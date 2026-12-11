@@ -67,5 +67,5 @@
 
 ## 
 
-![Profile Views](https://komarev.com)
+![Profile Views](https://komarev.com/ghpvc/?foolcoding=foolcoding)
 
