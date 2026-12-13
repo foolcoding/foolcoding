@@ -65,7 +65,4 @@
 
 [![Solved.ac프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=fooling1)](https://solved.ac/fooling1)
 
-## 
-
-![Profile Views](https://komarev.com/ghpvc/?username=foolcoding)
 
